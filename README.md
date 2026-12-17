@@ -35,7 +35,7 @@ The training cells use Colab paths (`/content`, Google Drive), so they need path
 | CNN from scratch | 42 | 25.0% | 0.108 | [csv](cnn_seed42_test_predictions.csv) | [pth](cnn_best_seed42.pth) |
 | CNN from scratch | 123 | 25.0% | 0.107 | [csv](cnn_seed123_test_predictions.csv) | [pth](cnn_best_seed123.pth) |
 | CNN from scratch | 777 | 25.0% | 0.101 | [csv](cnn_seed777_test_predictions.csv) | [pth](cnn_best_seed777.pth) |
-| MobileNetV3 Small, frozen | not recorded | 82.5% | 0.826 | [csv](frozen_mobilenet_test_predictions%20%281%29.csv) | [pth](mobilenet_v3_small_4classes.pth) |
+| MobileNetV3 Small, frozen | not recorded | 82.5% | 0.826 | [csv](frozen_mobilenet_test_predictions.csv) | [pth](mobilenet_v3_small_4classes.pth) |
 | MobileNetV3 Small, fine-tuned | 42 | 87.5% | 0.874 | [csv](finetuned_seed42_test_predictions.csv) | [pth](finetuned_best_seed42.pth) |
 | MobileNetV3 Small, fine-tuned | 123 | 85.0% | 0.848 | [csv](finetuned_seed123_test_predictions.csv) | [pth](finetuned_best_seed123.pth) |
 | **MobileNetV3 Small, fine-tuned** | **777** | **88.1%** | **0.877** | [csv](finetuned_seed777_test_predictions.csv) | [pth](finetuned_best_seed777.pth) |
