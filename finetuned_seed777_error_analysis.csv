@@ -1,0 +1,11 @@
+image,true_label,predicted_label,possible_cause,visible_observation
+test/bag/photo_5266978666820870451_w.jpg,bag,cups,unclear,Large bag; no clear visual cause
+test/bag/photo_5266978666820870468_w.jpg,bag,cups,background,Bag is small among other objects
+test/bag/photo_5266978666820870471_w.jpg,bag,sneaker,angle,Bag photographed from the narrow side
+test/cups/photo_5266978666820870411_w.jpg,cups,plastic_bottle,look-alike,Transparent drinking glass with a label
+test/cups/photo_5266978666820870412_w.jpg,cups,plastic_bottle,look-alike,Transparent drinking glass with a label
+test/cups/photo_5266978666820870414_w.jpg,cups,plastic_bottle,angle,Drinking glass photographed from above
+test/cups/photo_5266978666820870415_w.jpg,cups,plastic_bottle,look-alike,Transparent drinking glass with a label
+test/cups/photo_5266978666820870416_w.jpg,cups,plastic_bottle,look-alike,Transparent drinking glass with a label
+test/cups/photo_5266978666820870417_w.jpg,cups,plastic_bottle,look-alike,Transparent drinking glass with a label
+test/cups/photo_5266978666820870418_w.jpg,cups,bag,background,Drinking glass is very small in the scene

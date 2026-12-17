@@ -1,0 +1,10 @@
+model,seed,setting,validation_macro_f1,test_macro_f1,test_accuracy,predictions_file,status
+cnn,42,horizontal flip,0.603,0.10752688172043011,0.25,cnn_seed42_test_predictions.csv,completed
+cnn,123,horizontal flip,0.594,0.10695187165775401,0.25,cnn_seed123_test_predictions.csv,completed
+cnn,777,horizontal flip,0.443,0.10050251256281408,0.25,cnn_seed777_test_predictions.csv,completed
+finetuned,42,fine-tune last 2 feature blocks,0.818,0.8735971624422126,0.875,finetuned_seed42_test_predictions.csv,completed
+finetuned,123,fine-tune last 2 feature blocks,0.898,0.8477273463171335,0.85,finetuned_seed123_test_predictions.csv,completed
+finetuned,777,fine-tune last 2 feature blocks,0.917,0.8770829989356894,0.88125,finetuned_seed777_test_predictions.csv,completed
+cnn,42,no horizontal flip,0.6399999999999999,,,,validation-only regularization test
+frozen_mobilenet,not recorded,freeze features; train classifier,0.892,0.8257554945054946,0.825,frozen_mobilenet_test_predictions.csv,completed; initial seed not recorded
+cnn,123,mistaken copy before retraining,,,,,invalid run; excluded and rerun correctly
